@@ -1,4 +1,4 @@
-#CyberShield – SOC & Digital Forensics Lab
+CyberShield – SOC & Digital Forensics Lab
 
 Overview
 
