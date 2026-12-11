@@ -1,49 +1,60 @@
-CyberShield – SOC & Digital Forensics Lab
+# CyberShield – SOC & Digital Forensics Lab
 
-Overview
+A hands-on home lab where I practise Security Operations Centre (SOC)
+workflows: endpoint monitoring, log analysis, threat detection and
+digital forensics fundamentals, using Wazuh SIEM.
 
-CyberShield is a hands-on cybersecurity lab developed to practise Security Operations Centre (SOC) workflows, security monitoring, endpoint log collection, and digital forensics fundamentals.
+## Lab environment
 
-Lab Environment
+| Component | Details |
+|---|---|
+| SIEM | Wazuh 4.14.11 |
+| Server OS | Ubuntu Server 24.04.3 LTS |
+| Endpoint | Windows 10 (Wazuh agent) |
+| Virtualisation | Oracle VirtualBox |
+| Tools | PowerShell, Linux command line |
 
-SIEM: Wazuh 4.14.11
+## Architecture
 
-Server OS: Ubuntu Server 24.04.3 LTS
+![Lab architecture](screenshots/architecture.png)
 
-Endpoint OS: Windows 10
+## Current progress
 
-Virtualization: Oracle VirtualBox
+- [x] Deployed and configured Wazuh on Ubuntu Server
+- [x] Integrated a Windows 10 endpoint with the Wazuh server
+- [x] Collecting endpoint security events
+- [ ] Simulated attack scenarios with alert analysis
+- [ ] Custom detection rules
+- [ ] Investigation write-ups
 
-Additional Tools: PowerShell, Linux utilities
+## Planned experiments
 
-Current Implementation
+1. Failed logon attempts (Windows event ID 4625)
+2. Suspicious PowerShell activity
+3. File integrity monitoring
+4. Sysmon integration and custom detection rules
+5. Mapping detections to MITRE ATT&CK
 
-Deployed and configured the Wazuh environment.
+## Repository structure
 
-Integrated a Windows endpoint with the Wazuh server.
+| Folder | Contents |
+|---|---|
+| `config/` | Sanitised configuration notes |
+| `detection-rules/` | Custom Wazuh rules |
+| `docs/` | Setup and monitoring documentation |
+| `investigation-notes/` | Alert investigation notes |
+| `reports/` | Incident-style reports |
+| `screenshots/` | Dashboard and alert evidence |
 
-Started collecting endpoint security events.
+## Skills practised
 
-Began exploring security event monitoring and log analysis.
+SIEM deployment · Endpoint monitoring · Windows event log analysis ·
+Linux administration · PowerShell · Alert triage
 
-Project Objectives
+## Disclaimer
 
-Practise SIEM deployment and configuration.
+This project runs in a controlled, self-managed virtual lab for
+educational and defensive cybersecurity learning only.
 
-Understand endpoint security monitoring.
-
-Explore security event and log analysis.
-
-Develop foundational threat detection and investigation skills.
-
-Build practical knowledge relevant to entry-level SOC roles.
-
-Project Status
-
-In Progress
-
-Further lab exercises, configurations, screenshots, and technical documentation will be added as the project develops.
-
-Disclaimer
-
-This project is conducted in a controlled, self-managed virtual lab for educational and defensive cybersecurity learning.
+---
+Author: Saubhik Roy · [LinkedIn](https://www.linkedin.com/in/saubhik-roy)
